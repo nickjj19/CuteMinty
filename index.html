@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 💌 </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <img src="default-ask.gif" class="heart" alt="Valentine Heart">
+</div>
+    <div class="text">
+        <h1>Hiii Mintyy, will you be my Valentine please 🥰?</h1>
+        <button class="button"  id="yesBtn">Yeeee Minty will be Guin's Valentine</button>
+        <button class="button" id="noBtn">Nu!</button>
+        
+    </div>
+    <script src="val.js"></script>
+    <script>
+const confettiColors = ['#e0a3d6', '#2a1a4d', '#ffbdf9', '#bdfcff', '#fff', '#ff6bcb'];
+                function createHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'heart-fall';
+            heart.innerHTML = '❤';
+            heart.style.left = Math.random() * window.innerWidth + 'px';
+            heart.style.fontSize = (Math.random() * 1.5 + 1.5) + 'rem';
+            heart.style.color = confettiColors[Math.floor(Math.random() * confettiColors.length)];
+            heart.style.animationDuration = (Math.random() * 2 + 3) + 's';
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 4000);
+        }
+        setInterval(createHeart, 350);
+    </script>
+</body>
+<div class="background"></div>
+
+</body>
+</html>
